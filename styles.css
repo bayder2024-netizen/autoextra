@@ -1,0 +1,53 @@
+:root{
+  --accent:#d64500;
+  --dark:#0d0d0f;
+  --muted:#666;
+  --container:1100px;
+  --radius:8px;
+  font-family:Inter,system-ui,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--dark);line-height:1.45}
+.container{max-width:var(--container);margin:0 auto;padding:1rem}
+.topbar{background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:40}
+.topbar .container{display:flex;align-items:center;gap:1rem}
+.brand{display:flex;align-items:center;gap:.6rem}
+.logo{width:48px;height:48px;object-fit:contain}
+.nav{margin-left:auto;display:flex;gap:1rem}
+.nav a{color:var(--muted);text-decoration:none;padding:.6rem;border-radius:6px}
+.nav a:hover{background:#f6f6f6}
+.cta button{background:var(--accent);color:#fff;border:0;padding:.5rem .9rem;border-radius:6px}
+
+.hero{background:linear-gradient(90deg,#fff 60%, #fafafa);padding:2.4rem 0}
+.hero-inner{display:flex;gap:2rem;align-items:center}
+.hero h2{font-size:1.8rem;margin:0 0 .4rem}
+.hero p{color:var(--muted);margin:0 0 1rem}
+.hero-image{width:320px;border-radius:12px;object-fit:cover}
+
+.cards{padding:2rem 0}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.card{background:#fff;padding:1rem;border-radius:10px;border:1px solid #f0f0f0;text-align:center}
+.card img{width:56px;height:56px;margin-bottom:.6rem}
+
+.banner{background:#f9f9f9;padding:1.6rem;border-radius:10px;margin:1.2rem 0;text-align:center}
+.banner button{background:var(--accent);border:0;color:#fff;padding:.6rem 1rem;border-radius:8px}
+
+.find-store{padding:1.6rem 0}
+.store-search{display:flex;gap:.6rem;max-width:620px}
+.store-search input{flex:1;padding:.7rem;border:1px solid #ddd;border-radius:8px}
+.store-search button{padding:.7rem 1rem;background:var(--accent);color:#fff;border:0;border-radius:8px}
+
+.store-results .store{border:1px solid #eee;padding:.8rem;margin-top:.6rem;border-radius:8px;display:flex;justify-content:space-between;align-items:center}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.contact-form label{display:block;margin-bottom:.6rem}
+.contact-form input,.contact-form textarea{width:100%;padding:.6rem;border:1px solid #ddd;border-radius:6px}
+.contact-form button{background:var(--accent);color:#fff;border:0;padding:.6rem 1rem;border-radius:8px}
+
+.site-footer{border-top:1px solid #eee;padding:1rem 0;margin-top:2rem}
+.site-footer .container{display:flex;justify-content:space-between;align-items:center}
+@media(max-width:800px){
+  .hero-inner{flex-direction:column}
+  .nav{display:none}
+  .contact-grid{grid-template-columns:1fr}
+}

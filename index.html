@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FastLane Auto — Oil Change & Maintenance</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">
+        <img src="assets/logo-placeholder.png" alt="FastLane Auto logo" class="logo"/>
+        <h1>FastLane Auto</h1>
+      </div>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#locations">Find a Store</a>
+        <a href="#offers">Offers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="cta">
+        <button id="findStoreBtn">Find a Store</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h2>Fast oil changes — no appointment needed</h2>
+          <p>Quick, warranty-approved maintenance so your vehicle keeps running strong.</p>
+          <div class="hero-actions">
+            <button onclick="scrollToId('locations')">Find a Store</button>
+            <a href="#services" class="ghost">View Services</a>
+          </div>
+        </div>
+        <img src="assets/hero-car.jpg" alt="auto service" class="hero-image"/>
+      </div>
+    </section>
+
+    <section id="services" class="container cards">
+      <h3>Our Services</h3>
+      <div class="card-grid">
+        <article class="card">
+          <img src="assets/icon-oil.svg" alt="" />
+          <h4>Oil Change</h4>
+          <p>Synthetic & conventional oil changes, fast lanes available.</p>
+        </article>
+        <article class="card">
+          <img src="assets/icon-tires.svg" alt="" />
+          <h4>Tires & Wheels</h4>
+          <p>New tires, mounting, balancing and seasonal swaps.</p>
+        </article>
+        <article class="card">
+          <img src="assets/icon-brake.svg" alt="" />
+          <h4>Brakes</h4>
+          <p>Inspections, pad replacement and rotors.</p>
+        </article>
+        <article class="card">
+          <img src="assets/icon-fluids.svg" alt="" />
+          <h4>Fluid Services</h4>
+          <p>Coolant, transmission, power steering fluid exchange.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="offers" class="banner">
+      <div class="container">
+        <h3>Join the FastLane Rewards Club</h3>
+        <p>Exclusive discounts, service reminders and special offers.</p>
+        <button onclick="alert('Sign-up flow placeholder')">Join Now</button>
+      </div>
+    </section>
+
+    <section id="locations" class="container find-store">
+      <h3>Find a Store</h3>
+      <div class="store-search">
+        <input id="searchInput" type="text" placeholder="Enter city or postal code" />
+        <button id="searchBtn">Search</button>
+      </div>
+      <div id="storeResults" class="store-results">
+        <!-- JS will insert example results -->
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h3>About FastLane Auto</h3>
+      <p>Family-founded since 1980. Drop in anytime — fast, friendly techs and transparent pricing.</p>
+      <a class="link" href="#contact">Contact Us</a>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>Contact</h3>
+      <div class="contact-grid">
+        <div>
+          <h4>Email</h4>
+          <p>info@fastlaneauto.example</p>
+          <h4>Phone</h4>
+          <p>(555) 555-1212</p>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <label>
+            Name<input name="name" required/>
+          </label>
+          <label>
+            Email<input name="email" type="email" required/>
+          </label>
+          <label>
+            Message<textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> FastLane Auto. All rights reserved.</small>
+      <nav>
+        <a href="#terms">Terms</a> · <a href="#privacy">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
